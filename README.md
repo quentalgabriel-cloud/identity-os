@@ -14,6 +14,9 @@ dogfooding) — não em construção automatizada (gate de reativação não ati
   junho/2026: análise de todo o material de contexto, extração de repos/insights
   úteis, refinamentos de tese, e recomendação de convergência. Ponto-no-tempo,
   superável em rodadas futuras.
+- **[`rodadas/`](./rodadas/)** — registros das rodadas manuais do Identity OS
+  (dogfooding). Ver `rodadas/2026-06-15-rodada-01.md` (Rodada 01 — pausada na
+  validação humana, aguardando confirmação).
 
 ## Princípio de higiene (anti-padrão 3)
 
