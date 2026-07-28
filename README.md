@@ -8,6 +8,22 @@ uma pessoa ou negócio num **mapa operacional**: padrões de decisão, valores,
 heurísticas, contradições e evolução no tempo. Hoje roda **manualmente** (modo
 dogfooding) — não em construção automatizada (gate de reativação não atingido).
 
+## Hierarquia de autoridade
+
+A rodada de julho/2026 produziu cinco documentos em paralelo, e a auditoria constatou
+que o repositório ficou sem resposta única para *"o que estou autorizado a fazer amanhã"*.
+Esta é a resposta, e ela vence em caso de conflito:
+
+1. **[`planos/02-motor-veiculos-e-gates.md`](./planos/02-motor-veiculos-e-gates.md)** —
+   governa **alocação e autorização**. Se outro arquivo autoriza algo que este proíbe,
+   este vence.
+2. **[`AUDITORIA-2026-07.md`](./AUDITORIA-2026-07.md)** — governa a **correção** dos
+   demais. Nenhuma ação nova; só poda e subordinação.
+3. Todo o resto é **especificação**, não autorização. Ler para decidir, não para executar.
+
+**Gate de reativação (doc 05): NÃO atingido.** Nada neste repositório autoriza construir
+o pipeline automatizado.
+
 ## Conteúdo
 
 - **[`PARECER-2026-06.md`](./PARECER-2026-06.md)** — parecer consolidado de
@@ -15,8 +31,18 @@ dogfooding) — não em construção automatizada (gate de reativação não ati
   úteis, refinamentos de tese, e recomendação de convergência. Ponto-no-tempo,
   superável em rodadas futuras.
 - **[`rodadas/`](./rodadas/)** — registros das rodadas manuais do Identity OS
-  (dogfooding). Ver `rodadas/2026-06-15-rodada-01.md` (Rodada 01 — pausada na
-  validação humana, aguardando confirmação).
+  (dogfooding). Ver `rodadas/2026-06-15-rodada-01.md` (Rodada 01 — **pausada na
+  validação humana desde 15/06**. Fechá-la é a próxima ação do repositório).
+- **[`VSM-IDENTITY-OS.md`](./VSM-IDENTITY-OS.md)** — extensão organizacional: cruza o
+  motor com o Viable System Model de Beer. Testa a tese *"Identity OS é o S5 de um
+  sistema viável"* e a **refuta** na forma forte — é homologia estrutural, não isomorfismo.
+- **[`planos/`](./planos/)** — 01: protocolo de diagnóstico organizacional
+  (**suspenso**, ver cabeçalho do arquivo). 02: veículos, gates e horizontes de execução.
+- **[`prompts/`](./prompts/)** — 00: método para fazer modelo pequeno operar com rigor de
+  modelo grande. 01: os 26 prompts. **Especificação pré-gate, não fila de execução.**
+- **[`AUDITORIA-2026-07.md`](./AUDITORIA-2026-07.md)** — banca adversarial sobre os cinco
+  artefatos acima: 38 achados, e uma cláusula de deleção com data (27/08) que se aplica
+  também a ela mesma.
 
 ## Princípio de higiene (anti-padrão 3)
 

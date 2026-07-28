@@ -311,7 +311,7 @@ Todo item tem um artefato e um estado binário verificável por terceiro.
 | 3 | **Pergunta comercial enviada ao Victor** (texto literal em §2.3) e **respondida por escrito** | A resposta (sim/não + valor + prazo + acesso a dados, ou a recusa) está colada em `veiculos/occa.md`. "Ainda não respondeu" em 2026-08-11 conta como **não** |
 | 4 | **API key fora do cliente** no `massa-oportunidade`: chamada à API passa por rota de servidor | A chave não aparece no bundle servido; verificado por inspeção da aba de rede. Screenshot ou log anexado ao commit |
 | 5 | **Contagem de horas por veículo**, 14 dias, granularidade diária | Tabela com 14 linhas e 5 colunas em `ESTADO.md`. Sem estimativa retroativa: se não foi registrado no dia, entra como 0 |
-| 6 | **Zero artefatos conceituais novos.** Nenhum documento, diagrama, deck ou mockup sobre VSM, OCCA, Identity OS ou qualquer conceito novo | `git log` do período não contém arquivo novo além de `ESTADO.md`, `veiculos/occa.md` e edições nos existentes |
+| 6 | **A partir de 2026-07-29, zero artefatos conceituais novos.** Nenhum documento, diagrama, deck ou mockup sobre VSM, OCCA, Identity OS ou qualquer conceito novo. Os seis arquivos de 2026-07-28 (`VSM-IDENTITY-OS.md`, `planos/01`, `planos/02`, `prompts/00`, `prompts/01`, `AUDITORIA-2026-07.md`) são **dívida pré-existente**: recebem uma linha de estado cada em `ESTADO.md` e não contam para este critério | `git log` a partir de 2026-07-29 não contém arquivo novo além de `ESTADO.md` e `veiculos/occa.md`; edições nos existentes são permitidas apenas na classe §7.3 (remover e subordinar, nunca ampliar escopo) |
 
 ### 6.2 Horizonte 2 — até **2026-10-26** (90 dias)
 

@@ -1,8 +1,13 @@
 # Plano 01 — Diagnóstico Organizacional: rodar o Identity OS sobre uma organização
 
+> **SUSPENSO.** `planos/02` §2.3 proíbe qualquer hora alocada à OCCA até o item 3 do
+> horizonte 1 ser respondido por escrito. Se a resposta for não, este plano é arquivado
+> junto com a OCCA. **§10.1 não é executável hoje.**
+> — imposto pela auditoria de 2026-07-28 (`AUDITORIA-2026-07.md`, C2).
+
 **Caso:** OCCA
 **Data:** 2026-07-28
-**Status:** protocolo executável. **Não autorizado a virar software.**
+**Status:** protocolo **suspenso** (ver cabeçalho). **Não autorizado a virar software.**
 **Autor do motor:** Gabriel Quental (Identity OS, 6 agentes / 5 memórias / Graph of Self)
 
 ---

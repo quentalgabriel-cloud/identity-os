@@ -21,7 +21,7 @@ Delimitação aceita para este documento:
 
 | Uso | Permitido? |
 |---|---|
-| Usar estes prompts para rodar a **Rodada 02 manual** (dogfooding já sancionado) | Sim |
+| Usar estes prompts para rodar a **Rodada 02 manual** — condicionado ao item 11 do horizonte 2 de `planos/02` (após o item 7, ou o item 8 = "sim") | **Não hoje.** O PARECER §10.2 sancionou *uma* rodada manual, a 01, que já foi rodada — não um direito permanente a rodadas |
 | Usar como especificação de um engajamento pago que exija o pipeline | Sim — e nesse caso **diga explicitamente**, porque é o gate abrindo |
 | Disparar a construção do pipeline automatizado | **Não.** Gate fechado |
 
