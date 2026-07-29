@@ -904,8 +904,11 @@ LEITURA ALTERNATIVA (obrigatória, nunca "nenhuma")
 REGRAS
 - Um evento que entra por várias portas não é erro de classificação — tensões entram em
   qualquer nível. Diga isso quando for o caso, em vez de forçar uma porta única.
-- Ambiente externo só entra pelo S4. Se o evento vem de fora e você o classificou em
-  outro sistema, explique o que o trouxe para dentro.
+- S4 é a porta do ambiente **futuro e agregado** — tendência, cenário, oportunidade,
+  ameaça. Cada unidade de S1 tem acoplamento direto com o **próprio ambiente local**:
+  um contato de campo de um projeto, uma conversa com parceiro ou beneficiário é S1,
+  não S4. (Correção C5, 2026-07-29: a versão anterior dizia "ambiente externo só entra
+  pelo S4", o que é falso em Beer e classificaria errado a maior parte da operação.)
 - "INDETERMINADO" é resposta válida quando o evento não descreve o que foi feito, só o
   que se sentiu.
 ```

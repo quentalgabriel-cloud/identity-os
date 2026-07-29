@@ -19,9 +19,33 @@ semanas, ele é mais uma entrada que viola o anti-padrão 3 e deve ser deletado 
 
 ## 1. A pergunta de abertura: nona reancoragem ou primeira travessia de gate?
 
-**Veredito: é a nona reancoragem. Com uma assimetria real, que não a salva.**
+> ## ⚠ VEREDITO REVOGADO — correção de proveniência, 2026-07-29
+>
+> **O veredito abaixo está errado, e o erro é de premissa, não de raciocínio.**
+>
+> Este plano concluiu "nona reancoragem conceitual (H3)" a partir de um corpus que **não continha
+> o dado decisivo**: quem trouxe o VSM. Gabriel informou em 2026-07-29 que **Victor, da OCCA,
+> o convidou para desenhar a arquitetura**, e que **o VSM veio de Victor como diretriz do
+> projeto**. Os artefatos HTML do material minerado não são estudo — são **entrega já feita**.
+>
+> H3 está definida como *conceito novo forte → Gabriel reposiciona a tese inteira*. É expansão
+> empurrada de dentro. O que ocorreu é o inverso: **demanda externa puxando**, com contraparte,
+> escopo e entregável. Os nove "sinais" da §1.1 medem coincidência temporal entre o VSM e a
+> escrita de documentos — o que é igualmente compatível com "atendeu a um cliente". A evidência
+> não distinguia as duas hipóteses; este plano escolheu uma e a apresentou como veredito.
+>
+> A citação-âncora de B1 (*"projeto dele, não tem nada a ver com o Massa Hub"*, l.176, de 07/07)
+> registra que o **projeto** é de Victor. Não registra que Gabriel não seja o fornecedor — e ele é.
+>
+> **Consequência:** §1 inteira, a linha correspondente do resumo executivo (§9) e a leitura de
+> T4 em §8 ficam sem lastro. A §2 (teste do gate) sobrevive com os predicados corrigidos abaixo.
+> O erro cometido aqui é exatamente o que a auditoria classificou como o mais caro:
+> **inferência apresentada como fato.**
+>
+> **A pergunta que substitui esta seção não é "isto é distração?". É "de quem é o motor?"** —
+> ver §2.4, escrita na mesma correção.
 
-### 1.1 A evidência de que é reancoragem (H3)
+### 1.1 A evidência de que é reancoragem (H3) — REVOGADA, ver caixa acima
 
 H3 está definida `[R]` como: *"diante de um conceito novo forte, o reflexo é reposicionar a tese
 inteira em torno dele — 8 vezes em ~3 semanas"*. O teste não é se o conceito é bom. É se a tese
@@ -89,10 +113,10 @@ motor). Falhar em um reprova.
 
 | # | Condição necessária | O que sabemos | Lastro |
 |---|---|---|---|
-| **B1** | Existe um engajamento em que **Gabriel é o prestador** | **NÃO.** O que existe é participação numa conversa sobre "um projeto dele [do Victor]". Gabriel é interlocutor, não fornecedor | `[M]` l.176 |
-| **B2** | Há **contraprestação financeira** — valor e data | `[?]` **Desconhecido.** Zero ocorrências de valor, contrato, proposta, fatura ou honorário em todo o material minerado | `[M]` (busca exaustiva) |
-| **B3** | O entregável **exige o pipeline** (6 agentes sobre corpus real) | **NÃO, como escopado até hoje.** O pedido foi devolutiva sobre um documento; foi entregue sem pipeline. Predicado falsificado por execução | `[M]` l.180, l.196-590 |
-| **B4** | O cliente é identificável: OCCA (instituição) ou Victor (pessoa/empresa) | `[?]` Desconhecido. O material não diz quem contrataria nem quem tem orçamento | `[M]` |
+| **B1** | Existe um engajamento em que **Gabriel é o prestador** | ~~NÃO~~ → **SIM.** Victor convidou Gabriel para **desenhar a arquitetura**; os artefatos do material são entrega feita, não estudo | `[G]` 2026-07-29 |
+| **B2** | Há **contraprestação financeira** — valor e data | `[?]` **Ainda desconhecido.** Continua sendo o fato que falta — mas agora é pergunta sobre a **estrutura** (prestação, sociedade ou licença), não sobre a existência do engajamento. Ver §2.4 | `[G]` |
+| **B3** | O entregável **exige o pipeline** (6 agentes sobre corpus real) | ~~NÃO~~ → **PROVÁVEL SIM.** O objetivo declarado é implementar e validar na OCCA um sistema de memória de negócio e apoio à decisão, e depois vendê-lo. Isso é o motor, não uma devolutiva | `[G]` 2026-07-29 |
+| **B4** | O cliente é identificável: OCCA (instituição) ou Victor (pessoa/empresa) | ~~Desconhecido~~ → **OCCA**, com Victor como contraparte | `[G]` 2026-07-29 |
 | **B5** | Há **acesso ao corpus real** — atas, editais, decisões, prestações de contas | **NÃO.** Zero contato com a operação. As 20 críticas foram emitidas a partir de um único PDF, violando o próprio critério do material ("você descobre observando seis meses de operação") | `[M]` F7, l.2041 |
 | **B6** | Existe **autoridade declarada para exercer o A5** dentro da OCCA | **NÃO.** Lacuna 10: quem pode alterar a Constituição, quem aprova recomendação do S4, quem responde por decisão sobre lição emergente errada — sem resposta | `[M]` §10.10; T10 |
 | **B7** | O A5 organizacional tem **prazo, quorum e default** | **NÃO.** Nem a OCCA nem o motor têm. Transposto como está, produz deadlock institucional — o pessoal já está parado há 6 semanas | `[R]` A5 + `[H]` |
@@ -126,8 +150,36 @@ Três propriedades desta pergunta, que a tornam a certa:
   capacidade para a porta (a).
 
 Enquanto essa pergunta não for feita **e respondida por escrito**, nenhuma linha do pipeline
-automatizado é autorizada, e nenhuma hora deve ser alocada à OCCA. Fazer a pergunta é o item 2 do
-horizonte de 2 semanas (§6).
+automatizado é autorizada. Fazer a pergunta é o item 2 do horizonte de 2 semanas (§6).
+
+> **Correção 2026-07-29.** O bloqueio acima cai em parte: B1, B3 e B4 estão agora satisfeitos
+> (§2.2). Cai também a proibição de alocar horas à OCCA — o trabalho **já começou** e a arquitetura
+> já foi entregue; proibir o que já aconteceu não é guardrail, é ficção. O que permanece é B2, e
+> ele mudou de natureza: não é mais "é pago?", é **"qual a estrutura?"** — ver §2.4.
+
+### 2.4 A pergunta que substitui todas as outras: de quem é o motor?
+
+`[G]` 2026-07-29 — o objetivo declarado do engajamento é **implementar e validar na OCCA um
+sistema de memória de negócio e apoio à decisão, e depois vendê-lo como produto/serviço da OCCA**.
+
+Isso viola, por desenho e não por descuido, a condição 4 de §8 deste plano — *"Gabriel retém o
+aprendizado do motor; o cliente retém o output sobre si"*. Não é erro: é uma decisão comercial
+diferente, que ainda **não foi tomada explicitamente**. Três estruturas incompatíveis cabem no
+mesmo enunciado, e a diferença entre elas não é percentual — é quem detém o motor em dois anos:
+
+| Estrutura | O que Gabriel entrega | O que Gabriel retém | Risco dominante |
+|---|---|---|---|
+| **Prestador** | Arquitetura e implementação, por projeto ou hora | Aprendizado tácito. Nada mais | O motor vira feature do produto da OCCA. **Expropriação silenciosa** |
+| **Sócio de produto** | O mesmo, mais continuidade | Equity ou revenue share sobre o que for vendido | Diluição de foco; governança compartilhada de um ativo que era solo (tensiona H1) |
+| **Licenciador** | Licença do motor + implementação | Propriedade do motor; OCCA é primeiro cliente e caso de validação | Exige o motor existir como produto **antes** da venda — hoje não existe |
+
+**O risco real não é colapso de tracks (P1). É expropriação.** Cada entrega de arquitetura feita
+antes de a estrutura estar definida aumenta o valor de um ativo que está sendo construído dentro
+do veículo comercial de outra pessoa. Depois da validação, a estrutura já terá sido decidida
+pelos fatos — e a favor de quem detém o cliente.
+
+**Novo item bloqueante, precede tudo:** definir a estrutura por escrito com Victor **antes** da
+próxima entrega de arquitetura. Substitui a pergunta de §2.3 como ação prioritária.
 
 ---
 
@@ -458,7 +510,7 @@ Quatro condições, todas necessárias, todas verificáveis:
 | 1 | **Um cliente por vez.** Nunca dois engajamentos institucionais simultâneos | Contagem em `ESTADO.md` |
 | 2 | **Teto de horas declarado antes de assinar** (proposta: ≤ 30% das horas semanais registradas) | Tabela de horas do item 5 do horizonte 1 |
 | 3 | **O entregável ao cliente é um output do motor**, não um relatório artesanal. Se der para entregar sem o pipeline, não é P&D — é serviço | O entregável é reproduzível rodando o pipeline sobre o corpus do cliente |
-| 4 | **Gabriel retém o aprendizado do motor**; o cliente retém o output sobre si | Escrito no contrato |
+| 4 | ~~**Gabriel retém o aprendizado do motor**; o cliente retém o output sobre si~~ → **SUPERADA em 2026-07-29.** O plano acordado é vender o próprio sistema como produto/serviço da OCCA, o que rompe esta condição por desenho. Ela é substituída pela escolha de estrutura em §2.4, que precisa ser feita explicitamente | Estrutura definida por escrito antes da próxima entrega de arquitetura |
 
 Fora dessas quatro, é T4. E note que a **condição 3 é exatamente o predicado B3 do gate do
 doc 05** — o que significa que o gate já continha esta análise inteira, escrito em uma linha, em
@@ -471,7 +523,7 @@ O que faltava não era a regra. Era obedecê-la.
 
 | Pergunta | Resposta |
 |---|---|
-| Este material é a nona reancoragem ou uma travessia de gate? | **Nona reancoragem** (9 sinais, §1.1). É a primeira *elegível* ao gate (b) porque tem endereço real — e a elegibilidade está bloqueada por um fato comercial não verificado |
+| Este material é a nona reancoragem ou uma travessia de gate? | ~~Nona reancoragem~~ → **REVOGADO em 2026-07-29** (ver caixa em §1). O VSM veio de Victor como diretriz de um projeto real; Gabriel foi convidado a desenhar a arquitetura. Não é expansão empurrada de dentro, é demanda puxando de fora. O veredito original inferiu proveniência a partir de coincidência temporal |
 | A OCCA passa pela porta (b)? | **Não hoje.** 0/8 condições; B1/B3/B5 negados por evidência. Bloqueio em B2+B3; desbloqueio = uma pergunta ao Victor (§2.3) |
 | Qual veículo recebe a primeira instalação? | **Gabriel (pessoal)**: fechar a Rodada 01 até 2026-08-11. Escolha deliberadamente pequena, para que a capacidade fique com Massa Hub |
 | O material fecha alguma das 4 perguntas? | Só a **pergunta 3**, por tabela: legibilidade **refina**, não substitui. As outras três ganham evidência; a ratificação é do sujeito |

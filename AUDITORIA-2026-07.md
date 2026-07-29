@@ -7,6 +7,11 @@
 pareceres julgados um contra o outro e contra os arquivos. Achados não são repassados: são
 sustentados, rebaixados ou descartados, com o motivo.
 
+> **LEIA §9 ANTES DO RESTO.** Em 2026-07-29 chegou um fato que não estava no corpus: o VSM veio
+> de Victor, da OCCA, como diretriz de um projeto para o qual Gabriel foi **convidado a desenhar
+> a arquitetura**. Isso **revoga o eixo B** (anti-padrão) desta auditoria e o veredito de
+> "nona reancoragem". O eixo A sobrevive intacto. A ação prioritária passou a ser §9.5.
+
 **Aviso sobre este arquivo.** Ele é o sexto documento da mesma janela e dispara o sinal S1 de
 `planos/02` §7.2 exatamente como os cinco que audita. Não há isenção. Ele existe sob a mesma
 condição que impõe aos outros (§8) e não acrescenta nenhuma ação à fila: a única ação continua
@@ -438,13 +443,14 @@ conta como não.
 
 ## 6. A única próxima ação
 
-> **Até 2026-08-11, escrever os quatro vereditos de validação humana dentro de
-> `rodadas/2026-06-15-rodada-01.md` — RATIFICADO / REJEITADO / ADIADO-COM-DATA por pergunta — e
-> commitar. A seção 5 deixa de se chamar "PAUSA".**
+> **SUPERADA em 2026-07-29 — ver §9.**
 
-Verificável por terceiro: o arquivo contém quatro vereditos e um commit datado. É o item 1 do
-horizonte 1 de `planos/02`, sem alteração — esta auditoria não acrescenta ação nenhuma à fila, e
-não acrescentar é o resultado.
+> ~~Até 2026-08-11, escrever os quatro vereditos de validação humana dentro de
+> `rodadas/2026-06-15-rodada-01.md` — RATIFICADO / REJEITADO / ADIADO-COM-DATA por pergunta — e
+> commitar. A seção 5 deixa de se chamar "PAUSA".~~
+
+Continua sendo trabalho devido, e continua sendo o item 1 do horizonte 1 de `planos/02`. Deixou
+de ser a **primeira** ação porque uma ação com relógio comercial passou à frente dela (§9).
 
 No **mesmo commit**, e só nele, entram as três correções BLOQUEANTES (C1, C2, C3): são uma linha,
 um cabeçalho e uma célula de tabela, todas na classe que `planos/02` §7.3 autoriza sem gate
@@ -525,3 +531,81 @@ Registro final, para que o teste não seja lido como formalidade: `prompts/01-BI
 untracked, o que torna a remoção dele gratuita e sem rastro em `git log`. Os outros cinco estão
 comitados e a deleção deles é um commit visível. Essa assimetria é a favor do teste — o arquivo
 mais fácil de apagar é o maior, e o mais caro de apagar é o que carrega a decisão.
+
+---
+
+## 9. Correção de proveniência — 2026-07-29
+
+Esta seção foi acrescentada um dia depois do resto do documento, e revoga parte substancial dele.
+
+### 9.1 O fato que faltava
+
+`[G]` Gabriel informou em 2026-07-29:
+
+> Victor, da OCCA, o **convidou para desenhar a arquitetura** enviada no material. **O VSM veio de
+> Victor**, como uma das diretrizes do projeto. O objetivo é implementar e validar na OCCA um
+> sistema que gerencie memória de negócio e apoie tomada de decisão — dados, tendências
+> comportamentais empresariais, redirecionamento de rotas e prioridades, análise cruzada de risco
+> — para **depois vendê-lo como produto/serviço da OCCA**.
+
+Nada disso constava no corpus minerado. Os artefatos HTML não eram estudo: eram **entrega feita**.
+
+### 9.2 O que isso revoga
+
+**O eixo B desta auditoria — anti-padrão — cai por inteiro, junto com o veredito de `planos/02` §1.**
+
+H3 (reancoragem conceitual) é definida como *conceito novo forte → Gabriel reposiciona a tese
+inteira*: expansão empurrada de dentro. O que ocorreu é o inverso — **demanda externa puxando**,
+com contraparte, escopo e entregável. Os nove "sinais" listados mediam coincidência temporal entre
+a chegada do VSM e a produção de documentos, o que é igualmente compatível com *"atendeu a um
+cliente"*. A evidência nunca distinguiu as duas hipóteses.
+
+E aqui está o erro que importa registrar, porque é institucional e não acidental: esta auditoria
+escreveu, no eixo A, que *"inferência apresentada como fato é o erro mais caro aqui"* — e cometeu
+exatamente isso na camada acima, sobre o sujeito, com mais confiança do que sobre qualquer outro
+achado. **Um corpus não carrega a proveniência dos conceitos que contém.** Nenhuma quantidade de
+leitura atenta do ZIP produziria o fato de §9.1; só o sujeito o tinha. Toda inferência sobre
+motivação a partir de artefato herda esse limite, e nenhum dos auditores o marcou.
+
+Consequência de método, para as próximas rodadas: **proveniência é dado de entrada obrigatório.**
+Quem trouxe cada conceito, quando, e a pedido de quem. Sem isso, o A3 (extração de padrões) não
+distingue padrão do sujeito de padrão do ambiente do sujeito — e essa distinção é a diferença
+entre um mapa de identidade e uma projeção.
+
+### 9.3 O que sobrevive intacto
+
+O eixo A inteiro. A refutação do isomorfismo (§3) não dependia da proveniência e agora vale mais,
+porque Gabriel é o arquiteto e vai defender o desenho diante do cliente. Os erros técnicos sobre
+Beer continuam erros — C4 e C5 foram corrigidos nos arquivos nesta mesma data. O diagnóstico de
+**S4 atrofiado** na OCCA e a confusão **Constituição × Memória** continuam sendo os dois achados
+mais fortes sobre o cliente, e agora são material de trabalho em vez de crítica de arquibancada.
+
+### 9.4 A pergunta que substitui o eixo B
+
+Não é mais *"isto é distração?"*. É **"de quem é o motor?"**
+
+O plano acordado — validar na OCCA, depois vender como produto/serviço da OCCA — rompe por desenho
+a condição 4 de `planos/02` §8 (*"Gabriel retém o aprendizado do motor"*). Três estruturas cabem
+no mesmo enunciado, e a diferença entre elas é quem detém o ativo em dois anos: **prestador**
+(o motor vira feature do produto do cliente), **sócio de produto** (equity/revenue share), ou
+**licenciador** (o motor é de Gabriel, a OCCA é o primeiro cliente e o caso de validação).
+
+O risco dominante deixou de ser colapso de tracks (P1) e passou a ser **expropriação silenciosa**:
+cada entrega de arquitetura feita antes de a estrutura estar escrita aumenta o valor de um ativo
+que está sendo construído dentro do veículo comercial de outra pessoa. Depois da validação, a
+estrutura terá sido decidida pelos fatos, e os fatos favorecem quem detém o cliente.
+
+### 9.5 A única próxima ação, revisada
+
+> **Definir por escrito com Victor a estrutura de propriedade do sistema — prestação, sociedade ou
+> licença — antes da próxima entrega de arquitetura.**
+
+Verificável por terceiro: existe registro escrito da estrutura acordada, datado, anterior à
+próxima entrega. Tem relógio comercial, e por isso passa à frente dos quatro vereditos da
+Rodada 01 (§6), que continuam devidos até 2026-08-11.
+
+### 9.6 O que a correção **não** muda
+
+O gate do doc 05 continua **não atingido** — B2 segue aberto. Nada aqui autoriza construir o
+pipeline automatizado, e a cláusula de deleção de §8 continua valendo em 2026-08-27 para todos os
+seis arquivos, este inclusive. Uma premissa corrigida melhora o diagnóstico; não é entrega.

@@ -370,10 +370,13 @@ ainda não operado"* `[R]` **é literalmente Δ(declarada, vivida) com valor nã
 
 ### 4.3 (c) Velocidade e recursão
 
-**Velocidade.** Beer estabelece uma escala de constantes de tempo — S1 diário, S2 semanal, S3
-mensal, S4 contínuo prospectivo, S5 raro `[M]` — e a tese cibernética é que **a estabilidade vem
-da estratificação temporal, não da rigidez**: nenhuma camada é estática, elas apenas têm
-constantes diferentes.
+**Velocidade.** O material da OCCA propõe uma escala de constantes de tempo — S1 diário, S2
+semanal, S3 mensal, S4 contínuo prospectivo, S5 raro `[M]`. **Os números são dele, não de Beer**
+(correção C4, 2026-07-29: a versão anterior desta linha atribuía a escala a Beer e carregava a
+marca `[M]` na mesma frase). Beer sustenta que os sistemas operam em horizontes distintos e que
+**a estabilidade vem da estratificação temporal, não da rigidez** `[T]`: nenhuma camada é
+estática, elas apenas têm constantes diferentes. O teste de estratificação abaixo sobrevive
+intacto — ele só precisa da ordenação f(S5) < f(S4) < f(S1), não das cadências nominais.
 
 Aplicado ao sujeito-pessoa, isso produz um diagnóstico que nenhum agente do Identity OS
 produziu em seis rodadas de análise:

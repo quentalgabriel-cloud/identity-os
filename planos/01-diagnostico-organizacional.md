@@ -1,13 +1,21 @@
 # Plano 01 — Diagnóstico Organizacional: rodar o Identity OS sobre uma organização
 
-> **SUSPENSO.** `planos/02` §2.3 proíbe qualquer hora alocada à OCCA até o item 3 do
-> horizonte 1 ser respondido por escrito. Se a resposta for não, este plano é arquivado
-> junto com a OCCA. **§10.1 não é executável hoje.**
-> — imposto pela auditoria de 2026-07-28 (`AUDITORIA-2026-07.md`, C2).
+> **SUSPENSÃO LEVANTADA — 2026-07-29.** A suspensão imposta pela auditoria (C2) apoiava-se em
+> `planos/02` §2.3, *"nenhuma hora deve ser alocada à OCCA"*, que por sua vez apoiava-se na
+> premissa de que a OCCA era uma tentação a resistir. **Falso:** Victor convidou Gabriel para
+> desenhar a arquitetura, o VSM veio como diretriz do projeto, e a entrega já ocorreu. Proibir
+> horas num trabalho que já começou não é guardrail, é ficção.
+>
+> **O que permanece bloqueante** não é a alocação de horas — é a **estrutura de propriedade**
+> (`planos/02` §2.4). O objetivo acordado é validar o sistema na OCCA e vendê-lo como
+> produto/serviço da OCCA; enquanto prestação, sociedade ou licença não estiver escolhida por
+> escrito, cada entrega aumenta o valor de um ativo dentro do veículo comercial de outra pessoa.
+> **Executar o diagnóstico é permitido. Entregar mais arquitetura antes da estrutura, não.**
 
 **Caso:** OCCA
-**Data:** 2026-07-28
-**Status:** protocolo **suspenso** (ver cabeçalho). **Não autorizado a virar software.**
+**Data:** 2026-07-28 · **Corrigido:** 2026-07-29
+**Status:** protocolo **executável**, condicionado à estrutura de §2.4 do `planos/02`.
+**Não autorizado a virar software.**
 **Autor do motor:** Gabriel Quental (Identity OS, 6 agentes / 5 memórias / Graph of Self)
 
 ---

@@ -24,6 +24,16 @@ Esta é a resposta, e ela vence em caso de conflito:
 **Gate de reativação (doc 05): NÃO atingido.** Nada neste repositório autoriza construir
 o pipeline automatizado.
 
+> **Correção de proveniência — 2026-07-29.** O diagnóstico de "nona reancoragem conceitual"
+> que atravessava estes documentos **foi revogado**. Ele supunha que o VSM era uma tese que
+> Gabriel adotou sozinho; na verdade veio de **Victor, da OCCA**, como diretriz de um projeto
+> para o qual Gabriel foi convidado a desenhar a arquitetura. Não é expansão empurrada de
+> dentro, é demanda puxando de fora. Ver `AUDITORIA-2026-07.md` §9.
+>
+> A pergunta em aberto deixou de ser *"isto é distração?"* e passou a ser **"de quem é o
+> motor?"** — o sistema será validado na OCCA e vendido como produto/serviço da OCCA, e a
+> estrutura (prestação, sociedade ou licença) ainda não foi escolhida. Ver `planos/02` §2.4.
+
 ## Conteúdo
 
 - **[`PARECER-2026-06.md`](./PARECER-2026-06.md)** — parecer consolidado de
