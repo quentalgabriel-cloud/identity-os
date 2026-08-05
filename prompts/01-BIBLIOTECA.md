@@ -836,7 +836,7 @@ Inclua obrigatoriamente uma linha sobre cobertura de vozes e uma sobre proveniê
 
 Grade de leitura fixa em todo o bloco:
 
-| Sistema | Pergunta que ele responde | Cadência de aprendizado |
+| Sistema | Pergunta que ele responde |
 |---|---|---|
 | **S1 Operação** | Onde o trabalho acontece e o que ele gera | diária |
 | **S2 Coordenação** | O que impede as unidades de colidirem | semanal |
@@ -864,20 +864,19 @@ EVENTO A CLASSIFICAR:
 
 GRADE (definições operantes, use estas e não outras):
   S1  OPERAÇÃO — onde o trabalho real acontece; gera ações, documentos, reuniões,
-      decisões, mensagens, indicadores, feedbacks. Cadência: diária.
+      decisões, mensagens, indicadores, feedbacks.
   S2  COORDENAÇÃO — impede que unidades autônomas colidam: filas, agendas,
       dependências, prioridades, estados compartilhados. É malha, não gestor.
-      Cadência: semanal.
   S3  GOVERNANÇA — desempenho do presente: capacidade, recursos, orçamento, KPIs,
-      conformidade, workloads. Cadência: mensal.
+      conformidade, workloads.
   S3* AUDITORIA — compara operação real (dado bruto) com o que foi reportado.
       SOMENTE LEITURA, nunca comanda. Saídas: inconsistências, desvios, riscos,
       oportunidades.
   S4  INTELIGÊNCIA — olha para fora e para o futuro: tendências, cenários,
-      oportunidades, ameaças, previsões, hipóteses. É a única porta do ambiente externo.
-      Cadência: contínua.
+      oportunidades, ameaças, previsões, hipóteses. É a porta do ambiente FUTURO E
+      AGREGADO — cada unidade de S1 acopla direto no seu ambiente local.
   S5  IDENTIDADE — constituição: propósito, valores, princípios, critérios de decisão,
-      limites éticos, políticas. Muda raro. Cadência: transformação estrutural.
+      limites éticos, políticas. Muda raro.
   TRANSVERSAL — Atenção (filtros), Memória, Agentes, Aprendizagem Emergente. Não são
       sistemas; atravessam todos.
 
@@ -891,8 +890,11 @@ SISTEMAS TOCADOS: [<lista dos demais que o evento atravessa>, com uma linha cada
 POR QUE NÃO OS OUTROS: uma linha por sistema descartado, e cada linha tem de citar um
   atributo da definição que o evento NÃO satisfaz. Argumento repetido entre linhas é
   sinal de que a classificação não foi feita — refaça.
-CADÊNCIA ESPERADA: <diária|semanal|mensal|contínua|rara> — e se o evento estiver sendo
-  tratado numa cadência diferente da esperada, diga qual e por quê isso é um sintoma.
+ORDENAÇÃO TEMPORAL: <mais rápido que S4 | entre S4 e S5 | mais lento que S4> — só a
+  ordenação relativa f(S5) < f(S4) < f(S1), que é o que sobrevive em Beer. NÃO afirme
+  cadência nominal (diária/semanal/mensal): a escala de constantes de tempo é proposta
+  do material da OCCA, não doutrina de Beer, e tratar desvio dela como sintoma produz
+  achado falso com aparência de rigor. (Correção C4, 2026-07-29.)
 CONFIANÇA: LITERAL|INFERIDO|ESPECULATIVO
 FONTE DA INCERTEZA: <enumerada>|null
 
@@ -1135,8 +1137,9 @@ TENSÃO E SEU REGISTRO COMPLETO:
 JANELA: {{JANELA_TEMPORAL}}
 
 Uma tensão é um evento vivo: percorre o sistema até ser resolvida. Tensões entram em
-qualquer nível — não têm porta única, ao contrário do ambiente externo, que só entra
-pelo S4.
+qualquer nível — não têm porta única, ao contrário do ambiente futuro e agregado, que
+entra pelo S4; o ambiente local de cada unidade de S1 acopla diretamente nela.
+(Correção C5, aplicada também aqui em 2026-07-29.)
 
 ESTÁGIO 1 — PONTO DE ENTRADA
   {sistema_de_entrada: S1|S2|S3|S3*|S4|S5|TRANSVERSAL,

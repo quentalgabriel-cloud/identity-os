@@ -50,7 +50,9 @@ critério de "zero artefatos conceituais novos". Todos vencem em **2026-08-27**.
 | `planos/01-diagnostico-organizacional.md` | Como rodar o motor sobre uma organização | Vigente. Suspensão levantada em 29/07 |
 | `planos/02-motor-veiculos-e-gates.md` | Alocação e autorização — **vence em conflito** | Vigente. §1 **revogada** em 29/07; §2.4 acrescentada |
 | `prompts/00-ARQUITETURA-DE-PROMPTS.md` | Como fazer modelo pequeno operar com rigor | Vigente |
-| `prompts/01-BIBLIOTECA.md` | Os 26 prompts | Vigente como **especificação pré-gate**. C5 corrigida em 29/07 |
+| `prompts/01-BIBLIOTECA.md` | Os 26 prompts | Vigente como **especificação pré-gate**. C4 e C5 aplicadas por inteiro em 29/07 (a primeira passada corrigiu só metade de cada uma) |
+| `veiculos/occa.md` | O engajamento OCCA, a estrutura de propriedade e o caminho a produto | Vigente desde 29/07. Autorizado pelo item 6 |
+| `ESTADO.md` | O livro-razão | Este arquivo. Autorizado pelo item 6 |
 | `AUDITORIA-2026-07.md` | O que fica, o que se poda | Vigente. §9 (correção de proveniência) revoga o eixo B |
 
 Arquivos autorizados a nascer depois de 29/07: **este** e `veiculos/occa.md`. Nenhum outro.

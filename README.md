@@ -33,6 +33,10 @@ o pipeline automatizado.
 > A pergunta em aberto deixou de ser *"isto é distração?"* e passou a ser **"de quem é o
 > motor?"** — o sistema será validado na OCCA e vendido como produto/serviço da OCCA, e a
 > estrutura (prestação, sociedade ou licença) ainda não foi escolhida. Ver `planos/02` §2.4.
+>
+> **O que a correção NÃO revoga:** o padrão-meta *"expande a tese mais rápido do que executa"*
+> continua vigente — foi confirmado em junho, antes de a OCCA aparecer no material. O que caiu
+> foi a atribuição do episódio VSM a esse padrão, não o padrão. Ver `ESTADO.md` §6.
 
 ## Conteúdo
 
@@ -47,7 +51,12 @@ o pipeline automatizado.
   motor com o Viable System Model de Beer. Testa a tese *"Identity OS é o S5 de um
   sistema viável"* e a **refuta** na forma forte — é homologia estrutural, não isomorfismo.
 - **[`planos/`](./planos/)** — 01: protocolo de diagnóstico organizacional
-  (**suspenso**, ver cabeçalho do arquivo). 02: veículos, gates e horizontes de execução.
+  (**executável desde 29/07**; o bloqueante remanescente é a estrutura de propriedade,
+  ver `planos/02` §2.4). 02: veículos, gates e horizontes de execução.
+- **[`veiculos/occa.md`](./veiculos/occa.md)** — o veículo OCCA: o engajamento, a estrutura
+  de propriedade do motor, o que o sistema precisa ser, e o caminho de instância a produto.
+- **[`ESTADO.md`](./ESTADO.md)** — o livro-razão. Uma decisão só existe se estiver lá, com
+  data, dono e veículo. A tabela nasce vazia, e isso é o dado mais importante do repo.
 - **[`prompts/`](./prompts/)** — 00: método para fazer modelo pequeno operar com rigor de
   modelo grande. 01: os 26 prompts. **Especificação pré-gate, não fila de execução.**
 - **[`AUDITORIA-2026-07.md`](./AUDITORIA-2026-07.md)** — banca adversarial sobre os cinco

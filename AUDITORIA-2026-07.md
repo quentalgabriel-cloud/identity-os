@@ -428,8 +428,13 @@ afirmação.
 
 ## 5. A pergunta do gate
 
-**Não. O material OCCA/VSM não atravessa o gate de reativação do doc 05, por nenhuma das duas
-portas, e a reprovação é por evidência positiva, não por ausência dela.**
+> **SUPERADA em 2026-07-29 — ver §9.5.** O gate (b) passou de reprovado a **PARCIAL**: B1, B3 e B4
+> estão satisfeitos; **B2 continua aberto**, mas mudou de natureza — não é mais *"existe engajamento
+> pago?"* e sim *"qual a estrutura de propriedade?"* (`planos/02` §2.4). O texto abaixo está
+> mantido riscado, não removido, porque outros documentos o citam.
+
+~~**Não. O material OCCA/VSM não atravessa o gate de reativação do doc 05, por nenhuma das duas
+portas, e a reprovação é por evidência positiva, não por ausência dela.**~~
 
 O fato que falta é um só e não está na mão de Gabriel: **a resposta escrita do Victor à pergunta
 de `planos/02` §2.3** — existe escopo pago em que Gabriel entrega a constituição observada e a
@@ -552,7 +557,24 @@ Nada disso constava no corpus minerado. Os artefatos HTML não eram estudo: eram
 
 ### 9.2 O que isso revoga
 
-**O eixo B desta auditoria — anti-padrão — cai por inteiro, junto com o veredito de `planos/02` §1.**
+**Cai o veredito de `planos/02` §1 e os achados do eixo B que dependem de proveniência — não o
+eixo B inteiro.** Revogar por rótulo foi erro da primeira redação desta seção, corrigido em
+auditoria posterior no mesmo dia. A lista é fechada:
+
+| Achado | Estado | Por quê |
+|---|---|---|
+| Veredito "nona reancoragem" (`planos/02` §1, os 9 sinais) | **REVOGADO** | Depende inteiramente de proveniência |
+| "A OCCA é a instância mais recente do loop" (§8.3) | **REVOGADO** | Idem |
+| "`planos/01` aloca horas que `planos/02` proíbe" | **REVOGADO** | A proibição caiu com a premissa |
+| **CV2** — o conjunto viola o item 6 no minuto zero | **SOBREVIVE** | É fato de `git show`, não interpretação. Resolvido pela dívida pré-existente (C1), não pela proveniência |
+| **Veredito de T4 em §8** (dois mercados, 8 dimensões) | **SOBREVIVE** | Nenhuma das 8 dimensões usa proveniência |
+| **Padrão-meta "expande mais rápido do que executa"** | **SOBREVIVE** | Confirmado no PARECER de junho, antes de a OCCA existir no material. Ver `ESTADO.md` §6 |
+
+Esta distinção importa mais do que parece: seria conveniente demais uma correção de premissa
+limpar, de uma vez, tanto a atribuição errada quanto o guardrail que o sujeito construiu contra
+si mesmo. **O que caiu foi a atribuição do episódio VSM ao padrão — não o padrão.** O placar que
+o sustenta continua o mesmo: 0 de 5 ações de junho concluídas, tabela de decisões vazia em
+`ESTADO.md`, Rodada 01 pausada há 44 dias.
 
 H3 (reancoragem conceitual) é definida como *conceito novo forte → Gabriel reposiciona a tese
 inteira*: expansão empurrada de dentro. O que ocorreu é o inverso — **demanda externa puxando**,

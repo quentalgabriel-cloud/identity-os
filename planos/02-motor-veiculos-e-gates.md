@@ -37,8 +37,19 @@ semanas, ele é mais uma entrada que viola o anti-padrão 3 e deve ser deletado 
 > A citação-âncora de B1 (*"projeto dele, não tem nada a ver com o Massa Hub"*, l.176, de 07/07)
 > registra que o **projeto** é de Victor. Não registra que Gabriel não seja o fornecedor — e ele é.
 >
-> **Consequência:** §1 inteira, a linha correspondente do resumo executivo (§9) e a leitura de
-> T4 em §8 ficam sem lastro. A §2 (teste do gate) sobrevive com os predicados corrigidos abaixo.
+> **Consequência, delimitada** (escopo reduzido em 2026-07-29 após auditoria — a redação anterior
+> revogava demais): caem a §1 inteira e a linha correspondente do resumo executivo (§9). A §2
+> (teste do gate) sobrevive com os predicados corrigidos abaixo.
+>
+> **O veredito de T4 em §8 NÃO cai.** Ele é derivado de uma comparação de acumulação entre dois
+> mercados em oito dimensões (pipeline, grafo, rede, ciclo de venda, comprador, preço, regime do
+> motor, pressuposto de design), e **nenhuma delas usa proveniência**. O que cai é apenas a frase
+> de atribuição em §8.3 — *"a OCCA é a instância mais recente do loop"*. A configuração de vender
+> produto institucional continua sendo o **teste** da condição 3, não a dispensa dela.
+>
+> **O padrão-meta também não cai.** *"Gabriel expande a tese mais rápido do que executa"* foi
+> confirmado no PARECER de junho, de forma independente e antes de a OCCA existir no material.
+> O que caiu foi a **atribuição do episódio VSM** a esse padrão. Ver `ESTADO.md` §6.
 > O erro cometido aqui é exatamente o que a auditoria classificou como o mais caro:
 > **inferência apresentada como fato.**
 >
@@ -89,11 +100,15 @@ Elegível não é aprovado. Três fatos rebaixam a assimetria:
    engajamento cujo entregável já foi produzido à mão não é um engajamento que "exige o pipeline".
 3. **O gate exige dinheiro e não há evidência de nenhum.** §2.
 
-**Formulação final da resposta à pergunta 1:** este material é a nona reancoragem conceitual, pelo
+**Formulação final da resposta à pergunta 1** — ~~REVOGADA em 2026-07-29, ver caixa em §1~~:
+~~este material é a nona reancoragem conceitual, pelo
 comportamento e pela forma. É também a primeira que tem uma porta possível para o gate (b) — e
 essa porta está fechada por um fato comercial que ninguém verificou. Enquanto o fato não for
 verificado, tratar a OCCA como travessia de gate é reancoragem se disfarçando de execução, que é
-a forma mais cara do anti-padrão 1 porque parece rigor `[R]` §9.2(5).
+a forma mais cara do anti-padrão 1 porque parece rigor `[R]` §9.2(5).~~
+
+**O fato comercial foi verificado em 2026-07-29 e a resposta inverte a conclusão acima:** o
+engajamento existe, Gabriel é o prestador, e o VSM veio do cliente. Ver §2.2 e §2.4.
 
 ---
 
@@ -150,7 +165,16 @@ Três propriedades desta pergunta, que a tornam a certa:
   capacidade para a porta (a).
 
 Enquanto essa pergunta não for feita **e respondida por escrito**, nenhuma linha do pipeline
-automatizado é autorizada. Fazer a pergunta é o item 2 do horizonte de 2 semanas (§6).
+automatizado é autorizada, ~~e nenhuma hora deve ser alocada à OCCA~~ (esta última oração foi
+**revogada em 2026-07-29** — ver caixa abaixo; está restaurada e riscada porque `planos/01` e
+`AUDITORIA-2026-07.md` CV1 a citam entre aspas como literal desta seção). Fazer a pergunta é o
+item 2 do horizonte de 2 semanas (§6).
+
+> **Norma de correção, adotada em 2026-07-29 e vinculante daqui em diante:** texto revogado é
+> **riscado, nunca removido**. A versão anterior desta linha apagou a oração acima sem registro,
+> deixando duas citações do repositório apontando para um texto inexistente. Numa correção cuja
+> lição declarada é *"proveniência é dado de entrada obrigatório"*, apagar a fonte é o defeito
+> mais irônico possível — e foi cometido.
 
 > **Correção 2026-07-29.** O bloqueio acima cai em parte: B1, B3 e B4 estão agora satisfeitos
 > (§2.2). Cai também a proibição de alocar horas à OCCA — o trabalho **já começou** e a arquitetura
@@ -303,7 +327,7 @@ O que o material permite fazer é **eliminação, não seleção**:
 
 | Candidato | O que o material estabelece |
 |---|---|
-| OCCA | **Inelegível hoje.** 0/8 condições do gate (b); B1/B3/B5 negados por evidência (§2.2). Volta a ser candidata se e somente se a pergunta de §2.3 voltar "sim" |
+| OCCA | ~~Inelegível hoje, 0/8~~ → **Elegível e parcial desde 2026-07-29** (B1/B3/B4 satisfeitos, §2.2). O que falta é a **estrutura de propriedade** (§2.4), não a existência do engajamento |
 | Track Eric | **Não avaliável.** Zero lastro no material minerado |
 | Casarão | **Não avaliável.** Zero lastro |
 | Massa Hub | Não precisa do motor para atingir o próprio gate. Continua sendo o destino de capacidade, não de instalação |
@@ -329,7 +353,8 @@ diz para vender o princípio.
 
 **Decisão exclusiva de Gabriel:** aceitar "refina" e escrevê-lo na constituição, ou recusar. A
 recusa tem consequência explícita e deve ser assumida: substituir significa reposicionar a Massa
-Hub, e reposicionar a Massa Hub antes do beta é a nona reancoragem consumada em cima do único
+Hub, e reposicionar a Massa Hub antes do beta seria reancoragem consumada em cima do único
+[a numeração "nona" foi revogada em 2026-07-29, ver §1; o risco descrito permanece] 
 track que pode abrir um gate.
 
 ### 5.4 Pergunta 4 — H2 (validação externa) está calibrando ou adiando?
@@ -524,7 +549,7 @@ O que faltava não era a regra. Era obedecê-la.
 | Pergunta | Resposta |
 |---|---|
 | Este material é a nona reancoragem ou uma travessia de gate? | ~~Nona reancoragem~~ → **REVOGADO em 2026-07-29** (ver caixa em §1). O VSM veio de Victor como diretriz de um projeto real; Gabriel foi convidado a desenhar a arquitetura. Não é expansão empurrada de dentro, é demanda puxando de fora. O veredito original inferiu proveniência a partir de coincidência temporal |
-| A OCCA passa pela porta (b)? | **Não hoje.** 0/8 condições; B1/B3/B5 negados por evidência. Bloqueio em B2+B3; desbloqueio = uma pergunta ao Victor (§2.3) |
+| A OCCA passa pela porta (b)? | ~~Não hoje, 0/8 condições~~ → **PARCIAL desde 2026-07-29.** B1, B3 e B4 satisfeitos (§2.2); **B2 aberto** e transformado em pergunta de **estrutura**, não de existência. Desbloqueio = estrutura de propriedade escrita (§2.4), não a pergunta de §2.3 |
 | Qual veículo recebe a primeira instalação? | **Gabriel (pessoal)**: fechar a Rodada 01 até 2026-08-11. Escolha deliberadamente pequena, para que a capacidade fique com Massa Hub |
 | O material fecha alguma das 4 perguntas? | Só a **pergunta 3**, por tabela: legibilidade **refina**, não substitui. As outras três ganham evidência; a ratificação é do sujeito |
 | Dois mercados = P3 ou T4? | **T4.** Acumulam em 1 de 8 dimensões, e a única que acumula é a camada commodity |

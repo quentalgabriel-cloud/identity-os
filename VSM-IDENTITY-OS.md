@@ -24,12 +24,12 @@ mesmo: se não for consultado para decidir, não deveria existir (§9.4).
 1. **Nada da Rodada 01 é estado-base.** P1–P6, H1–H3, T7, T8 e o Ato 5 são *candidatos
    pendentes* do gate A5, pausado desde 2026-06-15 `[R]`. Quando este documento os usa,
    usa-os como hipóteses nomeadas, não como fatos estabelecidos.
-2. **Este documento é a reancoragem conceitual nº 9.** A sequência do parecer tinha oito
-   (SiaS → Reputation Economy → BaaS → Graph of Self → Harness Engineering → 12 modos →
-   Titans/5 memórias → Motor vs. Veículo) `[R]`. VSM/Beer é a nona, e a tese central é
-   literalmente uma reposição da tese inteira em torno de um conceito novo forte — a
-   definição exata de H3. Escrever este documento **não ratifica** a reancoragem. §9 existe
-   por causa disto.
+2. ~~**Este documento é a reancoragem conceitual nº 9.**~~ — **REVOGADO em 2026-07-29.**
+   O VSM não foi adotado por Gabriel: veio de **Victor, da OCCA**, como diretriz de um projeto
+   para o qual ele foi convidado a desenhar a arquitetura (`AUDITORIA-2026-07.md` §9). H3 é
+   expansão empurrada de dentro; isto é demanda puxando de fora. O que **não** cai é o
+   padrão-meta *"expande a tese mais rápido do que executa"*, confirmado em junho antes de a
+   OCCA existir no material — e §9 continua existindo por causa dele.
 3. **A tese central é hipótese não testada.** Zero casos de uso executados. O material
    organizacional inteiro é um diagrama, dois HTMLs e uma conversa de três horas; nenhuma
    linha dele tocou a operação real da OCCA.
@@ -699,7 +699,10 @@ Três coisas, todas baratas e todas dentro de P2 (organizar o que já existe):
 
 ### 9.3 O que este documento é, se for honesto sobre si
 
-Ele é a nona reancoragem, formalizada com rigor. Rigor não é imunidade. O corpus previu em junho
+Ele foi classificado como a nona reancoragem — **classificação revogada em 2026-07-29**: o VSM
+veio de Victor, da OCCA, como diretriz de um projeto real (ver `AUDITORIA-2026-07.md` §9).
+O que segue vale como advertência geral, não como diagnóstico deste episódio.
+Rigor não é imunidade. O corpus previu em junho
 o comportamento de julho e isso não impediu o comportamento `[R]` — o que significa que um
 sistema de autoconhecimento que diagnostica corretamente e não altera a ação está funcionando
 como legitimação, não como guardrail. **A análise vira o próprio veículo de expansão.**
